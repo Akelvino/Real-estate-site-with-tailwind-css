@@ -1,5 +1,19 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
 @import "tailwindcss";
 
+@theme{
+    --font-primary:"Outfit", sans-serif;
+}
+
+@layer base{
+    body{
+        @apply font-primary;
+    }
+}
+
+
 .nav_links{
-    @apply text-white hover:text-gray-400;
+    @apply md:text-white hover:text-gray-400 transition-colors duration-300;
 }
