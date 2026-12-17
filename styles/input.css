@@ -1,1 +1,5 @@
 @import "tailwindcss";
+
+.nav_links{
+    @apply text-white hover:text-gray-400;
+}
