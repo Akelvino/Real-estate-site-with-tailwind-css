@@ -16,3 +16,29 @@ navLink.forEach(link =>{
         Hamburg.classList.toggle("ri-close-line");
     })
 })
+
+const swiper = new Swiper('.swiper', {
+  
+  direction: 'horizontal',
+  loop: true,
+
+  slidesPerView: 1,
+  spaceBetween: 20,
+
+  breakpoints: {
+        640: {
+            slidesPerView: 2,
+        },
+        1024: {
+            slidesPerView: 3,
+        },
+        1280: {
+            slidesPerView: 4,
+        },
+    },
+
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+});

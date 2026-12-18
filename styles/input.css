@@ -15,5 +15,5 @@
 
 
 .nav_links{
-    @apply md:text-white hover:text-gray-400 transition-colors duration-300;
+    @apply md:text-white hover:text-gray-400 transition-colors  duration-300;
 }
