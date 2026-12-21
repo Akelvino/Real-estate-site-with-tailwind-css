@@ -11,6 +11,9 @@
     body{
         @apply font-primary;
     }
+    .footer__link{
+        @apply text-gray-400 hover:text-white duration-300 transition-colors cursor-pointer;
+    }
 }
 
 
