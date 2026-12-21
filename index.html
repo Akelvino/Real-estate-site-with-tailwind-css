@@ -11,7 +11,7 @@
     <title>Estate - GreatStack</title>
 </head>
 
-<body>
+<body class="overflow-x-hidden">
     <header id="home"
         class="top-0 left-0 w-full bg-[url('../img/header_img.png')] bg-cover min-h-screen bg-center overflow-hidden mb-4">
         <nav
@@ -36,7 +36,7 @@
                 </div>
             </div>
         </nav>
-        <div class="text-white min-h-screen flex flex-col text-center justify-center px-6 md:px-20 lg:px-32">
+        <div class="home__text text-white min-h-screen flex flex-col text-center justify-center px-6 md:px-20 lg:px-32">
             <h2 class="text-5xl sm:text-6xl md:text-[82px] max-w-3xl inline-block mx-auto font-semibold pt-20">Explore
                 home that fit your dream.</h2>
             <div class="space-x-6 mt-16">
@@ -46,9 +46,9 @@
         </div>
     </header>
 
-    <section id="about" class="min-h-screen">
+    <section id="about" class="min-h-screen overflow-x-hidden">
         <div
-            class="container mx-auto p-4 sm:p-20 lg:p-32 w-full overflow-hidden flex flex-col justify-center items-center">
+            class="about__content container mx-auto p-4 sm:p-20 lg:p-32 w-full overflow-hidden flex flex-col justify-center items-center">
             <h1 class="text-2xl sm:text-4xl font-bold mb-2">About <span
                     class="underline underline-offset-1 decoration-1 under font-light">Our Brand</span></h1>
             <p class="text-gray-500 max-w-80 text-center mb-8">Passionate About Properties, Dedicated to Your Vision.
@@ -85,7 +85,7 @@
     </section>
 
     <section id="project" class="min-h-screen">
-        <div class="container mx-auto p-4 sm:p-20 lg:p-32 w-full overflow-hidden ">
+        <div class="project__content container mx-auto p-4 sm:p-20 lg:p-32 w-full overflow-hidden ">
             <div class="flex flex-col justify-center items-center">
                 <h1 class="text-2xl sm:text-4xl font-bold mb-2">Project <span
                         class="underline underline-offset-1 decoration-1 under font-light">Completed</span></h1>
@@ -161,40 +161,40 @@
     </section>
 
     <section id="testimonials">
-        <div class="container mx-auto p-4 sm:p-20 lg:p-32 w-full overflow-hidden">
+        <div class="test__cont container mx-auto p-4 sm:p-20 lg:p-32 w-full overflow-hidden">
             <div class="flex flex-col justify-center items-center">
                 <h1 class="text-2xl sm:text-4xl font-bold mb-2">Customer <span
                         class="underline underline-offset-1 decoration-1 under font-light">Testimonials</span></h1>
                 <p class="text-gray-500 max-w-80  mb-8 text-center">Real Stories from Those Who Found Home with Us</p>
             </div> 
             <div class="grid grid-col-1 md:grid-cols-3 gap-4 justify-center md:justify-start">
-                    <div class="bg-white shadow-lg border border-gray-100 px-8 py-12 flex flex-col items-center justify-center max-w-[340px] text-center">
-                        <img class="mb-4" src="./img/profile_img_1.png" alt="">
+                    <div class="test_card bg-white shadow-lg border border-gray-100 px-8 py-12 flex flex-col items-center justify-center max-w-[340px] text-center">
+                        <img class="mb-4 test-img" src="./img/profile_img_1.png" alt="">
                         <h1 class="text-xl text-gray-700 font-medium">Donald Jackman</h1>
                         <p class="text-gray-500 mb-4 text-sm">Marketing Manager</p>
                         <span class="text-red-500 mb-4">★★★★★</span>
                         <p class="text-gray-600">From the very first meeting, they understood my vision and helped me find the perfect property. Their attention to detail and commitment to client satisfaction is unmatched.</p>
                     </div>
-                    <div class="bg-white shadow-lg border border-gray-100 px-8 py-12 flex flex-col items-center justify-center max-w-[340px] text-center">
-                        <img class="mb-4" src="./img/profile_img_2.png" alt="">
+                    <div class="test_card bg-white shadow-lg border border-gray-100 px-8 py-12 flex flex-col items-center justify-center max-w-[340px] text-center">
+                        <img class="mb-4 test-img" src="./img/profile_img_2.png" alt="">
                         <h1 class="text-xl text-gray-700 font-medium">Richard Nelson</h1>
                         <p class="text-gray-500 mb-4 text-sm">UI/UX Designer</p>
                         <span class="text-red-500 mb-4">★★★★</span>
                         <p class="text-gray-600">From the very first meeting, they understood my vision and helped me find the perfect property. Their attention to detail and commitment to client satisfaction is unmatched.</p>
                     </div>
-                <div class="bg-white shadow-lg border border-gray-100 px-8 py-12 flex flex-col items-center justify-center max-w-[340px] text-center">
-                    <img class="mb-4" src="./img/profile_img_3.png" alt="">
-                    <h1 class="text-xl text-gray-700 font-medium">James Washington</h1>
-                    <p class="text-gray-500 mb-4 text-sm">Co-Founder</p>
-                    <span class="text-red-500 mb-4">★★★★</span>
-                    <p class="text-gray-600">From the very first meeting, they understood my vision and helped me find the perfect property. Their attention to detail and commitment to client satisfaction is unmatched.</p>
-                </div>
+                    <div class="test_card bg-white shadow-lg border border-gray-100 px-8 py-12 flex flex-col items-center justify-center max-w-[340px] text-center">
+                        <img class="mb-4 test-img" src="./img/profile_img_3.png" alt="">
+                        <h1 class="text-xl text-gray-700 font-medium">James Washington</h1>
+                        <p class="text-gray-500 mb-4 text-sm">Co-Founder</p>
+                        <span class="text-red-500 mb-4">★★★★</span>
+                        <p class="text-gray-600">From the very first meeting, they understood my vision and helped me find the perfect property. Their attention to detail and commitment to client satisfaction is unmatched.</p>
+                    </div>
             </div>
         </div>
     </section>
 
     <section id="contact">
-        <div class="container mx-auto px-4 sm:p-20 lg:p-32">
+        <div class="contact__content container mx-auto px-4 sm:p-20 lg:p-32">
             <div class="flex flex-col justify-center items-center">
                 <h1 class="text-2xl sm:text-4xl font-bold mb-2">Contact<span
                         class="underline underline-offset-1 decoration-1 under font-light">With Us</span></h1>
@@ -220,8 +220,8 @@
         </div>
     </section>
 
-    <footer>
-        <div class="container mx-auto px-4 md:px-20 lg:px-32 bg-gray-900 w-full overflow-hidden">
+    <footer class="bg-gray-900">
+        <div class="container mx-auto px-4 md:px-20 lg:px-32  w-full overflow-hidden">
             <div class="flex flex-col md:flex-row justify-center items-start md:gap-8 pt-10">
                 <div class="md:max-w-1/3 mb-8 md:mb-0">
                     <img src="./img/logo_dark.svg" alt="">
@@ -253,6 +253,7 @@
 
 
 
+    <script src="./js/scrollreveal.min.js"></script>
     <script src="./js/swiper-bundle.min.js"></script>
     <script src="./js/main.js"></script>
 </body>

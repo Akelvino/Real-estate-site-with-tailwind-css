@@ -42,3 +42,19 @@ const swiper = new Swiper('.swiper', {
     prevEl: '.swiper-button-prev',
   },
 });
+
+
+const sr = ScrollReveal({
+    origin: 'bottom',
+    distance: '60px',
+    duration: 3000,
+    delay: 600,
+    reset: true,
+});
+
+sr.reveal(".home__text");
+sr.reveal(".about__content",{origin:'right', distance:'100px',opcity:1});
+sr.reveal(".project__content",{origin:'left', distance:'100px',opcity:1});
+sr.reveal(".test__cont",{origin:'right'});
+sr.reveal(".contact__content");
+sr.reveal(".test_card",{distance:'100px', interval:100})
